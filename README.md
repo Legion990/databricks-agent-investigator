@@ -1,5 +1,7 @@
 # Incident Investigation Agent for Databricks
 
+> **Deployed end to end on Databricks Free Edition.** See [DEPLOYMENT.md](DEPLOYMENT.md) for the setup, architecture, process flow and the issues I fixed.
+
 This agent runs inside a Databricks workspace. When a job run fails, it looks for the reason, writes a short report and tells you how sure it is. It only reads from your jobs, tables and permissions. It never changes them.
 
 ## What it does
